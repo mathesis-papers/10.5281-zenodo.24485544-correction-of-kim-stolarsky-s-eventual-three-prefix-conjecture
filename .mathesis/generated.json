@@ -28,9 +28,9 @@
     "manuscript/kim-stolarsky-note/metadata.json": "f8bbf5a4f3cc466831b6ab49114df775ee941f8000a5df640676ed78ca3b2e1e",
     "manuscript/kim-stolarsky-note/note.tex": "ab2c33abd449ca48c92f02a38472daff78c5402dc9fae16b2328b13f5998552e",
     "manuscript/kim-stolarsky-note/verify.py": "3eccb25d6b0858f589bf106052c323180374e21cef3d41e04a44376c8d39f3cd",
-    "paper.json": "8ed0e832f01e5653b7391651e47244dd2db0e85686e6c03be8674f9022628447",
+    "paper.json": "de8d99ad8722f49a03f55dcdf2c61d1d949a43055bf5b301e35104251bed90bc",
     "paper.pdf": "2d75a75cfe93e4e8f1cd7a14a8ae513d298e8f550c7f822ea78beabbea9a626d",
     "source.archive": "6a4e5499fb309d7dc0c506b6bc994e20e926558a7499a2f35eef70e64023b11b"
   },
-  "snapshot_identity": "e1c5147d844956a8d925b62c51dc116876cebaa542674cd548e28d5f28a521d3"
+  "snapshot_identity": "abb639894118b3decf13840f5f02094a0394ce4701fd606c42b3c3e299662e1d"
 }
